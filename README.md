@@ -27,6 +27,8 @@ The cleanup has four steps:
 
 ![All the steps](samples/cleaned/19MU1A0148_everything_steps.jpg)
 
+To see how each step works, with the pictures, open [the cleanup notebook](notebooks/image_cleanup.ipynb). It runs in Jupyter Notebook.
+
 ## Sample data
 
 All certificates here are made by our own code. Meghavaram University, the students and the numbers are all made up, and each certificate is marked as a sample. No real documents are used.
@@ -54,4 +56,5 @@ To clean one image of your own: `python backend/cleanup.py path/to/image.jpg`
 | `samples/messy/` | the same certificates as bad scans |
 | `samples/cleaned/` | results of the cleanup |
 | `backend/cleanup.py` | the cleanup code |
+| `notebooks/image_cleanup.ipynb` | the cleanup explained step by step |
 | `tests/` | tests for the cleanup |
